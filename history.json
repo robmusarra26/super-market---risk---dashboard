@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "date": "2025-11-30",
-      "risk": 2.8,
-      "kind": "monthly_backfill"
-    },
-    {
       "date": "2025-12-31",
       "risk": 3.4,
       "kind": "monthly_backfill"
@@ -101,6 +96,19 @@
       "DGS10": 4.98,
       "credit": 3.26,
       "VIX": 17.2,
+      "kind": "daily"
+    },
+    {
+      "date": "2026-10-31",
+      "risk": 4.3,
+      "kind": "monthly_backfill"
+    },
+    {
+      "date": "2026-11-02",
+      "risk": 4.3,
+      "DGS10": 4.94,
+      "credit": 3.44,
+      "VIX": 19.42,
       "kind": "daily"
     }
   ]
