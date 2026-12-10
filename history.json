@@ -182,6 +182,14 @@
       "credit": 3.63,
       "VIX": 23.26,
       "kind": "daily"
+    },
+    {
+      "date": "2026-12-10",
+      "risk": 4.9,
+      "DGS10": 5.01,
+      "credit": 3.6,
+      "VIX": 21.83,
+      "kind": "daily"
     }
   ]
 }
